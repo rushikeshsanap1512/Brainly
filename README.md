@@ -2,6 +2,14 @@
 
 Brainly is a full-stack personal knowledge hub where you can save, organize, search, and publicly share YouTube videos, X/Twitter posts, articles, documents, and standalone notes.
 
+## Live Demo
+
+- **Live Website:** [https://brainly-nine-pi.vercel.app](https://brainly-nine-pi.vercel.app)
+- **Backend API:** [https://brainly-o1yl.onrender.com](https://brainly-o1yl.onrender.com)
+- **API Health Check:** [https://brainly-o1yl.onrender.com/api/v1/health](https://brainly-o1yl.onrender.com/api/v1/health)
+
+> **Note:** The backend is hosted on Render's free tier, so the first request after inactivity may take ~30–50 seconds to wake up.
+
 ## Features
 
 - **Secure Authentication**: Username/password signup & signin using `bcryptjs` password hashing, `Zod` schema validation, and signed `JWT` tokens (7-day expiry).
